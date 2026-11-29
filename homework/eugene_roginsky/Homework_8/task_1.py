@@ -7,9 +7,3 @@ if bonus:
     salary += random.randint(100, 1000)
 
 print(f"'${salary}'")
-
-
-
-
-
-
